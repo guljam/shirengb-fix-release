@@ -38,7 +38,8 @@ When too many pile up, the gust of wind arrives.)
 - The gust arrives when too much action recording piles up on one floor. The following meaningless actions
   are no longer recorded, so the gust arrives a little later:
   opening a menu and just closing it, pressing START and cancelling without changing direction,
-  stopping after moving, and continuing to walk into a wall.
+  the extra "stop" that was recorded when you released the button after walking or attacking,
+  and continuing to walk into a wall.
 - If you change direction several times with START, only the last direction is recorded.
 - Repeatedly walking in the same direction, attacking or waiting in place is recorded in groups,
   so it takes up less space.
